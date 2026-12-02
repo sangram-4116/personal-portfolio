@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sangram Das | Full-Stack Web Developer</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Sangram<span>.dev</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="hero-tag">Full-Stack Web Developer</p>
+      <h1>Hi, I'm <span>Sangram Das</span></h1>
+      <p class="hero-desc">
+        I build responsive, user-friendly web applications and secure backend APIs.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <p>
+            I am a passionate Full-Stack Web Developer focused on building clean,
+            responsive front-end interfaces and reliable Node.js/MongoDB back-end systems.
+            I enjoy turning complex problems into simple, intuitive digital experiences.
+          </p>
+          <p>
+            Currently completing my Full-Stack Web Development internship, where I have
+            built authentication APIs, practiced Git workflows, and developed responsive web applications.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <p>HTML5, CSS3, Flexbox, CSS Grid, Responsive Design, JavaScript (ES6+)</p>
+        </div>
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <p>Node.js, Express.js, RESTful APIs, JWT Authentication, bcrypt</p>
+        </div>
+        <div class="skill-card">
+          <h3>Database & Tools</h3>
+          <p>MongoDB, Mongoose, Git, GitHub, VS Code, Thunder Client / Postman</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-body">
+            <h3>User Authentication API</h3>
+            <p>
+              A secure REST API built with Node.js, Express, and MongoDB featuring
+              bcrypt password hashing, JWT login tokens, and protected route middleware.
+            </p>
+            <div class="tech-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+              <span>JWT</span>
+            </div>
+            <a href="https://github.com" target="_blank" class="project-link">
+              View Source Code &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body">
+            <h3>Git Workflow & Version Control</h3>
+            <p>
+              Hands-on repository demonstrating branching, feature integration,
+              merge conflict resolution, and clean commit history management.
+            </p>
+            <div class="tech-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Version Control</span>
+            </div>
+            <a href="https://github.com" target="_blank" class="project-link">
+              View Source Code &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              A fully responsive personal portfolio built with semantic HTML5,
+              modern CSS Grid/Flexbox, and vanilla JavaScript smooth scrolling.
+            </p>
+            <div class="tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="#home" class="project-link">Live Demo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <form class="contact-form" id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Sangram Das. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
